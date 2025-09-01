@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+ai_env/
+data/raw/
+data/processed/
+.vscode/
+.env
